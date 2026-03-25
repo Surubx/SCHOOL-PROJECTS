@@ -1,0 +1,248 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|f:\\referate uni\\an 2 sem 2\\duminica\\part 2\\the app\\ticket_booking_system\\ticket_booking_system_he23155\\ticket_booking_system_he23155\\classes\\general.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\general.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\mainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\mainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\administrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\administrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\color.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\mainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\mainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\organizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\organizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\discount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\discount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\ticket_booking_system_he23155\\classes\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F423BD5E-29D4-434E-8387-CFB689CD879C}|Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155.csproj|solutionrelative:ticket_booking_system_he23155\\classes\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 182,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\User.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\User.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\User.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\User.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwJkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:25:14.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\MainPage.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\MainPage.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\MainPage.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\MainPage.cs",
+              "ViewState": "AgIAAMgDAAAAAAAAAAAUwMMDAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:10:16.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Staff.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\Staff.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Staff.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\Staff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:04:50.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Color.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Color.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\Color.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Color.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\Color.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:08:44.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Organizer.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Organizer.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\Organizer.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Organizer.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\Organizer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwCUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:04:46.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Venue.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Venue.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\Venue.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Venue.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\Venue.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwBQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T22:18:55.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Payment.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\Payment.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Payment.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\Payment.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:43:22.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Discount.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Discount.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\Discount.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Discount.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\Discount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:43:05.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Ticket.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\Ticket.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Ticket.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\Ticket.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAQwDcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T17:58:19.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Administrator.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Administrator.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\Administrator.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Administrator.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\Administrator.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T00:56:49.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Customer.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\Customer.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Customer.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\Customer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowC4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T00:53:44.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Event.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Event.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\Event.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\Event.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\Event.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwDUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T02:34:32.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "General.cs",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\General.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\Classes\\General.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\Classes\\General.cs",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\Classes\\General.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAcwFgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T10:12:29.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.cs [Design]",
+              "DocumentMoniker": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\MainPage.cs",
+              "RelativeDocumentMoniker": "Ticket_Booking_System_HE23155\\MainPage.cs",
+              "ToolTip": "F:\\Referate UNI\\An 2 Sem 2\\Duminica\\part 2\\The App\\Ticket_Booking_System\\Ticket_Booking_System_HE23155\\Ticket_Booking_System_HE23155\\MainPage.cs [Design]",
+              "RelativeToolTip": "Ticket_Booking_System_HE23155\\MainPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T02:59:52.948Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
